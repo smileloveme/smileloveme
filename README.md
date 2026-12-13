@@ -1,10 +1,7 @@
 <div align="center">
   <a href="https://smileloveme.net/">
-    <img src="https://smileloveme.net/wp-content/uploads/smileloveme-icon-192.png" alt="SmileLoveMe Studio" width="76" height="76" />
+    <img src="./assets/studio-hero-banner.png" alt="SmileLoveMe Studio — Calm 4K Aesthetics & Eco PC Care for Windows 10 & 11" width="100%" />
   </a>
-
-  <h1>SmileLoveMe Studio</h1>
-  <p><strong>Calm, Local-First, Zero-Admin Desktop Utilities for Windows 10 &amp; 11</strong></p>
 
   <p>
     <a href="https://smileloveme.net/"><img src="https://img.shields.io/badge/Website-smileloveme.net-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -69,7 +66,7 @@
 scoop bucket add smileloveme https://github.com/trungdungalpha/scoop-smileloveme
 scoop install saverplanet nature21
 
-# Microsoft WinGet (PR #505178 & #505179 submitted to microsoft/winget-pkgs)
+# Microsoft WinGet (Azure Sandbox Passed — PR #505178 & #505179)
 # winget install SmileLoveMe.SaverPlanet
 # winget install SmileLoveMe.Nature21
 ```
