@@ -19,24 +19,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.1.9</code></h3>
-      <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
-      <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
-      </a>
-      <ul>
-        <li><strong>24/7 Eco Autopilot + Smart Game Guard:</strong> Cuts 15-30 W idle draw while preserving 100% full FPS in games.</li>
-        <li><strong>Tri-Vendor 0-UAC Thermals:</strong> Live NVIDIA, AMD Ryzen APU (<code>atiadlxx.dll</code>), Intel Iris Xe/Arc (<code>ControlLib.dll</code>) &amp; NVMe S.M.A.R.T. temps.</li>
-        <li><strong>Used-PC Forensics:</strong> 23 ms native Win32 Battery IOCTL, SMBIOS soldered vs. socketed RAM slots, EDID panel &amp; dead-pixel tests.</li>
-        <li><strong>Ultra-Light Footprint:</strong> ~13 MB Deep Tray RAM, zero kernel drivers, 50.30 MB verified setup.</li>
-      </ul>
-      <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.9)</strong></a> &middot;
-        <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
-        <a href="https://github.com/trungdungalpha/smileloveme-studio/releases">GitHub Releases</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3>Nature21 <code>v2.0.15</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
@@ -54,6 +36,24 @@
         <a href="https://github.com/trungdungalpha/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3>SaverPlanet <code>v2.1.9</code></h3>
+      <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
+      <a href="https://smileloveme.net/saverplanet/">
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
+      </a>
+      <ul>
+        <li><strong>24/7 Eco Autopilot + Smart Game Guard:</strong> Cuts 15-30 W idle draw while preserving 100% full FPS in games.</li>
+        <li><strong>Tri-Vendor 0-UAC Thermals:</strong> Live NVIDIA, AMD Ryzen APU (<code>atiadlxx.dll</code>), Intel Iris Xe/Arc (<code>ControlLib.dll</code>) &amp; NVMe S.M.A.R.T. temps.</li>
+        <li><strong>Used-PC Forensics:</strong> 23 ms native Win32 Battery IOCTL, SMBIOS soldered vs. socketed RAM slots, EDID panel &amp; dead-pixel tests.</li>
+        <li><strong>Ultra-Light Footprint:</strong> ~13 MB Deep Tray RAM, zero kernel drivers, 50.30 MB verified setup.</li>
+      </ul>
+      <p>
+        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.9)</strong></a> &middot;
+        <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
+        <a href="https://github.com/trungdungalpha/smileloveme-studio/releases">GitHub Releases</a>
+      </p>
+    </td>
   </tr>
 </table>
 
@@ -64,11 +64,11 @@
 ```powershell
 # Install via Official Scoop Bucket (Instant)
 scoop bucket add smileloveme https://github.com/trungdungalpha/scoop-smileloveme
-scoop install saverplanet nature21
+scoop install nature21 saverplanet
 
 # Microsoft WinGet (Azure Sandbox Passed — PR #505178 & #505179)
-# winget install SmileLoveMe.SaverPlanet
 # winget install SmileLoveMe.Nature21
+# winget install SmileLoveMe.SaverPlanet
 ```
 
 ---
