@@ -33,7 +33,7 @@
       <p>
         <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.16)</strong></a> &middot;
         <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
-        <a href="https://github.com/trungdungalpha/smileloveme-studio/releases">GitHub Releases</a>
+        <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -51,7 +51,7 @@
       <p>
         <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.10)</strong></a> &middot;
         <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
-        <a href="https://github.com/trungdungalpha/smileloveme-studio/releases">GitHub Releases</a>
+        <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
   </tr>
@@ -63,7 +63,7 @@
 
 ```powershell
 # Install via Official Scoop Bucket (Instant)
-scoop bucket add smileloveme https://github.com/trungdungalpha/scoop-smileloveme
+scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
 
 # Microsoft WinGet (Azure Sandbox Passed — PR #505178 & #505179)
@@ -77,7 +77,7 @@ scoop install nature21 saverplanet
 
 - **100% User-Mode, Zero Kernel Drivers:** Every sensor (Win32 Battery IOCTL, Storage S.M.A.R.T., SMBIOS Type 16/17, signed vendor user-mode DLLs) runs strictly without administrator elevation or Ring-0 drivers.
 - **Native Performance & Low RAM:** Built on modern `.NET 8`, C#, Win32 P/Invoke, and hardware-accelerated Light Liquid-Glass / Classic WebView2 interfaces with instant toggle parity.
-- **Transparent Releases:** Every public installer publishes verifiable SHA-256 checksums on [smileloveme.net/app-releases](https://smileloveme.net/app-releases/) and mirrors cleanly to [smileloveme-studio](https://github.com/trungdungalpha/smileloveme-studio).
+- **Transparent Releases:** Every public installer publishes verifiable SHA-256 checksums on [smileloveme.net/app-releases](https://smileloveme.net/app-releases/) and mirrors cleanly to [smileloveme-studio](https://github.com/smileloveme/smileloveme-studio).
 
 ---
 
@@ -96,7 +96,7 @@ scoop install nature21 saverplanet
   <a href="https://smileloveme.net/">Official Website</a> &middot;
   <a href="https://smileloveme.net/download-app/">Download Center</a> &middot;
   <a href="https://smileloveme.net/app-releases/">Release Checksums</a> &middot;
-  <a href="https://github.com/trungdungalpha/smileloveme-studio">Release Hub</a> &middot;
-  <a href="https://github.com/trungdungalpha/scoop-smileloveme">Scoop Bucket</a> &middot;
+  <a href="https://github.com/smileloveme/smileloveme-studio">Release Hub</a> &middot;
+  <a href="https://github.com/smileloveme/scoop-smileloveme">Scoop Bucket</a> &middot;
   <a href="https://smileloveme.net/contact/">Contact</a>
 </div>
