@@ -89,6 +89,7 @@ scoop install nature21 saverplanet
 - [How to Check CPU & GPU Temperature on Windows 11 Without Admin or BIOS](https://smileloveme.net/check-cpu-gpu-temp-windows-11-without-admin/)
 - [How to Check If Laptop RAM Is Soldered or Upgradeable on Windows 11](https://smileloveme.net/check-soldered-ram-slots-windows-11/)
 - [Best Free Lightweight 4K Wallpaper Apps for Windows 11 (Low RAM Alternatives)](https://smileloveme.net/best-free-lightweight-wallpaper-apps-windows-11/)
+- [How to Check NVMe SSD Health & Test Fake USB Flash Drives on Windows 11](https://smileloveme.net/check-ssd-health-fake-usb-drive-windows-11/)
 
 ---
 
