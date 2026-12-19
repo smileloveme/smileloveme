@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nature21 <code>v2.0.16</code></h3>
+      <h3>Nature21 <code>v2.0.17</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
         <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-preview.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
@@ -28,16 +28,16 @@
         <li><strong>Independent Per-Monitor 4K UHD:</strong> Curated nature, OLED dark, NASA &amp; personal folders with adaptive Windows 11 accent tint.</li>
         <li><strong>30,000+ Global FM &amp; Ambient Mixer:</strong> Lo-Fi radio + local rain, forest &amp; weather-matched focus soundscapes with 4 EQ presets.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Liquid-Glass Live Bar breaks &amp; calm breathing sessions.</li>
-        <li><strong>Ultra-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 49.98 MB verified setup.</li>
+        <li><strong>Ultra-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.09 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.16)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.17)</strong></a> &middot;
         <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.1.10</code></h3>
+      <h3>SaverPlanet <code>v2.1.11</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
         <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
@@ -46,10 +46,10 @@
         <li><strong>24/7 Eco Autopilot + Smart Game Guard:</strong> Cuts 15-30 W idle draw while preserving 100% full FPS in games.</li>
         <li><strong>Tri-Vendor 0-UAC Thermals:</strong> Live NVIDIA, AMD Ryzen APU (<code>atiadlxx.dll</code>), Intel Iris Xe/Arc (<code>ControlLib.dll</code>) &amp; NVMe S.M.A.R.T. temps.</li>
         <li><strong>Used-PC Forensics:</strong> 23 ms native Win32 Battery IOCTL, SMBIOS soldered vs. socketed RAM slots, EDID panel &amp; dead-pixel tests.</li>
-        <li><strong>Ultra-Light Footprint:</strong> ~13 MB Deep Tray RAM, zero kernel drivers, 50.44 MB verified setup.</li>
+        <li><strong>Ultra-Light Footprint:</strong> ~13 MB Deep Tray RAM, zero kernel drivers, 50.55 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.10)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.11)</strong></a> &middot;
         <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
