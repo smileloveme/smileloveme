@@ -22,7 +22,7 @@
       <h3>Nature21 <code>v2.0.18</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
-        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-preview.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v2018.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
@@ -40,7 +40,7 @@
       <h3>SaverPlanet <code>v2.2.0</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v220.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
