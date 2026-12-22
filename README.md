@@ -19,37 +19,37 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nature21 <code>v2.0.17</code></h3>
+      <h3>Nature21 <code>v2.0.18</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
         <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-preview.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
-        <li><strong>Independent Per-Monitor 4K UHD:</strong> Curated nature, OLED dark, NASA &amp; personal folders with adaptive Windows 11 accent tint.</li>
-        <li><strong>30,000+ Global FM &amp; Ambient Mixer:</strong> Lo-Fi radio + local rain, forest &amp; weather-matched focus soundscapes with 4 EQ presets.</li>
-        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Liquid-Glass Live Bar breaks &amp; calm breathing sessions.</li>
-        <li><strong>Ultra-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.09 MB verified setup.</li>
+        <li><strong>Now Showing Bar &amp; 1-Click Shuffle 4K:</strong> 10,000 duplicate-free 4K scenes, 20-scene Recent trail, <code>Ctrl+Alt+F</code> favorite anywhere &amp; 1-row category filters.</li>
+        <li><strong>30,000+ Global FM &amp; True 3-Band EQ:</strong> Live Warm Lo-Fi/Bass/Vocal EQ, Bluetooth headphone controls, Pinned Favorites playlist &amp; smart Zen Awake.</li>
+        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks &amp; calm breathing sessions.</li>
+        <li><strong>3 Pure Apple Themes &amp; ~9 MB Tray:</strong> Liquid Glass, Apple Flat &amp; Classic, 50.15 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.17)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.18)</strong></a> &middot;
         <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.1.11</code></h3>
+      <h3>SaverPlanet <code>v2.2.0</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
         <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
-        <li><strong>24/7 Eco Autopilot + Smart Game Guard:</strong> Cuts 15-30 W idle draw while preserving 100% full FPS in games.</li>
-        <li><strong>Tri-Vendor 0-UAC Thermals:</strong> Live NVIDIA, AMD Ryzen APU (<code>atiadlxx.dll</code>), Intel Iris Xe/Arc (<code>ControlLib.dll</code>) &amp; NVMe S.M.A.R.T. temps.</li>
-        <li><strong>Used-PC Forensics:</strong> 23 ms native Win32 Battery IOCTL, SMBIOS soldered vs. socketed RAM slots, EDID panel &amp; dead-pixel tests.</li>
-        <li><strong>Ultra-Light Footprint:</strong> ~13 MB Deep Tray RAM, zero kernel drivers, 50.55 MB verified setup.</li>
+        <li><strong>Max Survival Mode (Up to 2.5x Battery):</strong> 5 safe zero-admin OS levers, 4-layer Zero-Stuck AC restore &amp; 24/7 Headless Remote Mini UPS preset.</li>
+        <li><strong>4-Tier Live Power &amp; Battery Forecast:</strong> Multi-component real wattage &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
+        <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; HTML reports.</li>
+        <li><strong>3 Pure Apple Themes &amp; ~13 MB Tray:</strong> Liquid Glass, Apple Flat &amp; Classic, zero kernel drivers, 50.64 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.1.11)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.0)</strong></a> &middot;
         <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
@@ -90,7 +90,7 @@ scoop install nature21 saverplanet
 - [How to Check If Laptop RAM Is Soldered or Upgradeable on Windows 11](https://smileloveme.net/check-soldered-ram-slots-windows-11/)
 - [Best Free Lightweight 4K Wallpaper Apps for Windows 11 (Low RAM Alternatives)](https://smileloveme.net/best-free-lightweight-wallpaper-apps-windows-11/)
 - [How to Check NVMe SSD Health & Test Fake USB Flash Drives on Windows 11](https://smileloveme.net/check-ssd-health-fake-usb-drive-windows-11/)
-- [Best Free Global FM Radio & Ambient Rain Focus Apps for Windows 11](https://smileloveme.net/best-free-internet-radio-ambient-focus-app-windows-11/)
+- [Best Free Internet Radio & Ambient Rain Focus Apps for Windows 11 (Zero Ads)](https://smileloveme.net/best-free-internet-radio-ambient-focus-app-windows-11/)
 
 ---
 
