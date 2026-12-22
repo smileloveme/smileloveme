@@ -25,10 +25,10 @@
         <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-preview.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
-        <li><strong>Now Showing Bar &amp; 1-Click Shuffle 4K:</strong> 10,000 duplicate-free 4K scenes, 20-scene Recent trail, <code>Ctrl+Alt+F</code> favorite anywhere &amp; 1-row category filters.</li>
-        <li><strong>30,000+ Global FM &amp; True 3-Band EQ:</strong> Live Warm Lo-Fi/Bass/Vocal EQ, Bluetooth headphone controls, Pinned Favorites playlist &amp; smart Zen Awake.</li>
-        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks &amp; calm breathing sessions.</li>
-        <li><strong>3 Pure Apple Themes &amp; ~9 MB Tray:</strong> Liquid Glass, Apple Flat &amp; Classic, 50.15 MB verified setup.</li>
+        <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
+        <li><strong>30,000+ Global FM &amp; Soundscapes:</strong> Stream worldwide radio, rain mixes &amp; local music with true 3-Band Studio EQ, headphone controls &amp; smart Zen Awake.</li>
+        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks, calm breathing &amp; 1-click Clean Desktop.</li>
+        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.15 MB verified setup.</li>
       </ul>
       <p>
         <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.18)</strong></a> &middot;
@@ -43,10 +43,10 @@
         <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-preview.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
-        <li><strong>Max Survival Mode (Up to 2.5x Battery):</strong> 5 safe zero-admin OS levers, 4-layer Zero-Stuck AC restore &amp; 24/7 Headless Remote Mini UPS preset.</li>
-        <li><strong>4-Tier Live Power &amp; Battery Forecast:</strong> Multi-component real wattage &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
-        <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; HTML reports.</li>
-        <li><strong>3 Pure Apple Themes &amp; ~13 MB Tray:</strong> Liquid Glass, Apple Flat &amp; Classic, zero kernel drivers, 50.64 MB verified setup.</li>
+        <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
+        <li><strong>Live Power, CO2 &amp; 4-Tier Battery Forecast:</strong> Real multi-component wattage, yearly savings &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
+        <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
+        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.64 MB verified setup).</li>
       </ul>
       <p>
         <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.0)</strong></a> &middot;
