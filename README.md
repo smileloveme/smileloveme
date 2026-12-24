@@ -19,10 +19,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nature21 <code>v2.0.18</code></h3>
+      <h3>Nature21 <code>v2.0.19</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
-        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v2018.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v2019.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
@@ -31,25 +31,25 @@
         <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.15 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.18)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.19)</strong></a> &middot;
         <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.2.0</code></h3>
+      <h3>SaverPlanet <code>v2.2.1</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v220.png" alt="SaverPlanet Dashboard" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v221.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
         <li><strong>Live Power, CO2 &amp; 4-Tier Battery Forecast:</strong> Real multi-component wattage, yearly savings &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
         <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.64 MB verified setup).</li>
+        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.63 MB verified setup).</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.0)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.1)</strong></a> &middot;
         <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
