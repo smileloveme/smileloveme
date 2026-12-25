@@ -19,19 +19,19 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nature21 <code>v2.0.20</code></h3>
-      <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio &amp; 20-20-20 Eye Care</em></p>
+      <h3>Nature21 <code>v2.1.0</code></h3>
+      <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio, 2M+ RSS Podcasts &amp; Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
-        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v2018.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v210.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
-        <li><strong>30,000+ Global FM &amp; Soundscapes:</strong> Stream worldwide radio, rain mixes &amp; local music with true 3-Band Studio EQ, headphone controls &amp; smart Zen Awake.</li>
+        <li><strong>30,000+ Global FM &amp; 2M+ Zen Podcasts:</strong> Stream live FM and free RSS podcasts with Global + 15-country charts, Web Audio Smart Silence Trim, Up Next queue, 1-click OPML import/export, 3-Band EQ &amp; rain mixes.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks, calm breathing &amp; 1-click Clean Desktop.</li>
-        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.16 MB verified setup.</li>
+        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.25 MB verified setup.</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.0.20)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
         <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
@@ -40,7 +40,7 @@
       <h3>SaverPlanet <code>v2.2.1</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v220.png" alt="SaverPlanet Dashboard" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v221.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
