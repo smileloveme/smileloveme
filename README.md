@@ -28,7 +28,7 @@
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
         <li><strong>30,000+ Global FM &amp; 2M+ Zen Podcasts:</strong> Stream live FM and free RSS podcasts with Global + 15-country charts, Web Audio Smart Silence Trim, Up Next queue, 1-click OPML import/export, 3-Band EQ &amp; rain mixes.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks, calm breathing &amp; 1-click Clean Desktop.</li>
-        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.25 MB verified setup.</li>
+        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.26 MB verified setup.</li>
       </ul>
       <p>
         <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
