@@ -20,15 +20,15 @@
   <tr>
     <td width="50%" valign="top">
       <h3>Nature21 <code>v2.1.0</code></h3>
-      <p><em>4K Multi-Monitor Wallpapers, 30,000+ Global FM Radio, 2M+ RSS Podcasts &amp; Eye Care</em></p>
+      <p><em>4K Multi-Monitor Wallpapers, 2M+ Zen Podcasts, 30,000+ Global FM Radio &amp; Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
         <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v210.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
-        <li><strong>30,000+ Global FM &amp; 2M+ Zen Podcasts:</strong> Stream live FM and free RSS podcasts with Global + 15-country charts, Web Audio Smart Silence Trim, Up Next queue, 1-click OPML import/export, 3-Band EQ &amp; rain mixes.</li>
+        <li><strong>2M+ Zen Podcasts &amp; 30,000+ Global FM:</strong> Stream free RSS podcasts with Global + 15-country charts, Web Audio Smart Silence Trim, Up Next queue, 1-click OPML import/export &amp; System Tray controls, plus instant-start live FM with 3-Band EQ &amp; rain mixes.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks, calm breathing &amp; 1-click Clean Desktop.</li>
-        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.26 MB verified setup.</li>
+        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.27 MB verified setup.</li>
       </ul>
       <p>
         <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
