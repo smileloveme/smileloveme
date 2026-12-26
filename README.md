@@ -37,19 +37,19 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.2.1</code></h3>
+      <h3>SaverPlanet <code>v2.2.2</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v221.png" alt="SaverPlanet Dashboard" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v222.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
         <li><strong>Live Power, CO2 &amp; 4-Tier Battery Forecast:</strong> Real multi-component wattage, yearly savings &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
         <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.63 MB verified setup).</li>
+        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.70 MB verified setup).</li>
       </ul>
       <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.1)</strong></a> &middot;
+        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.2)</strong></a> &middot;
         <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
         <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
       </p>
