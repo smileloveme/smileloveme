@@ -25,16 +25,11 @@
         <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v210.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
-        <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; personal folders per screen with a live Now Showing bar, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
-        <li><strong>2M+ Zen Podcasts &amp; 30,000+ Global FM:</strong> Stream free RSS podcasts with Global + 15-country charts, Web Audio Smart Silence Trim, Up Next queue, 1-click OPML import/export &amp; System Tray controls, plus instant-start live FM with 3-Band EQ &amp; rain mixes.</li>
-        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Non-intrusive floating Live Bar breaks, calm breathing &amp; 1-click Clean Desktop.</li>
-        <li><strong>Whisper-Light Footprint:</strong> ~9 MB Deep Tray Hibernate, 0 ms instant reopen, 50.27 MB verified setup.</li>
+        <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; local folders per screen with Now Showing, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
+        <li><strong>2M+ Zen Podcasts &amp; 30,000+ FM:</strong> Stream free RSS podcasts with 15-country charts, Silence Trim, Up Next &amp; OPML sync, plus instant live FM with 3-Band EQ &amp; rain mixes.</li>
+        <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Gentle floating Live Bar eye breaks, calm breathing cues, focus timer sprints &amp; 1-click Clean Desktop toggle.</li>
+        <li><strong>Whisper-Light Footprint:</strong> Instant 0 ms reopen from System Tray, optional ~9 MB Deep Tray Hibernate &amp; 50.27 MB SHA-256 verified setup.</li>
       </ul>
-      <p>
-        <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
-        <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
-        <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
-      </p>
     </td>
     <td width="50%" valign="top">
       <h3>SaverPlanet <code>v2.2.2</code></h3>
@@ -43,16 +38,23 @@
         <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v222.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
-        <li><strong>Eco Autopilot &amp; Max Survival (Up to 2.5x Battery):</strong> Cuts idle watts with Smart Game Guard for full FPS, plus 5 zero-admin OS battery levers &amp; 24/7 Remote Desktop protection.</li>
-        <li><strong>Live Power, CO2 &amp; 4-Tier Battery Forecast:</strong> Real multi-component wattage, yearly savings &amp; unplugged runtime vs. Windows default across Max Survival, Eco, Balanced &amp; Max Performance.</li>
-        <li><strong>Tri-Vendor 0-UAC Thermals &amp; Used-PC Forensics:</strong> Live NVIDIA/AMD/Intel sensors, 23 ms Battery IOCTL, SMBIOS RAM topology, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>Visual Storage Map &amp; Safe Clean-Up:</strong> Disk treemap, duplicate finder, non-admin startup manager &amp; ~13 MB tray sleep (50.70 MB verified setup).</li>
+        <li><strong>Eco Autopilot &amp; Max Survival:</strong> Up to 2.5x unplugged battery via 5 zero-admin OS levers, Smart Game Guard for full FPS &amp; 24/7 Remote Desktop protection.</li>
+        <li><strong>Live Power &amp; Battery Forecast:</strong> Multi-component wattage, yearly CO2/bill savings &amp; unplugged runtime across Max Survival, Eco, Balanced &amp; Max Performance.</li>
+        <li><strong>Tri-Vendor 0-UAC PC Forensics:</strong> Live NVIDIA/AMD/Intel thermals, 23 ms Battery IOCTL, SMBIOS RAM slots, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
+        <li><strong>Storage Map &amp; Safe Clean-Up:</strong> Visual folder treemap, duplicate finder, non-admin startup manager, instant 0 ms reopen &amp; 50.70 MB verified setup.</li>
       </ul>
-      <p>
-        <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.2)</strong></a> &middot;
-        <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
-        <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
-      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
+      <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.2)</strong></a> &middot;
+      <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
     </td>
   </tr>
 </table>
