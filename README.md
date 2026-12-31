@@ -1,13 +1,13 @@
 <div align="center">
   <a href="https://smileloveme.net/">
-    <img src="./assets/studio-hero-banner.png?v=5" alt="SmileLoveMe Studio — Calm 4K Aesthetics & Eco PC Care for Windows 10 & 11" width="100%" />
+    <img src="./assets/studio-hero-banner.png?v=6" alt="SmileLoveMe Studio — Calm 4K Aesthetics & Eco PC Care for Windows 10 & 11" width="100%" />
   </a>
 
   <p>
-    <a href="https://smileloveme.net/"><img src="./assets/badge-website.svg?v=5" alt="Website smileloveme.net" /></a>&nbsp;
-    <a href="https://github.com/smileloveme/scoop-smileloveme"><img src="./assets/badge-winget.svg?v=5" alt="WinGet and Scoop CLI" /></a>&nbsp;
-    <a href="https://smileloveme.net/download-app/"><img src="./assets/badge-windows.svg?v=5" alt="Windows 10 and 11 x64 Zero Admin" /></a>&nbsp;
-    <a href="https://smileloveme.net/app-releases/"><img src="./assets/badge-sha256.svg?v=5" alt="100% Free SHA-256 Verified" /></a>
+    <a href="https://smileloveme.net/"><img src="./assets/badge-website.svg?v=6" alt="Website smileloveme.net" /></a>&nbsp;
+    <a href="https://github.com/smileloveme/scoop-smileloveme"><img src="./assets/badge-winget.svg?v=6" alt="WinGet and Scoop CLI" /></a>&nbsp;
+    <a href="https://smileloveme.net/download-app/"><img src="./assets/badge-windows.svg?v=6" alt="Windows 10 and 11 x64 Zero Admin" /></a>&nbsp;
+    <a href="https://smileloveme.net/app-releases/"><img src="./assets/badge-sha256.svg?v=6" alt="100% Free SHA-256 Verified" /></a>
   </p>
 </div>
 
@@ -19,7 +19,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/nature21/">
-        <img src="./assets/showcase-nature21.png?v=5" alt="Nature21 v2.1.3 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
+        <img src="./assets/showcase-nature21.png?v=6" alt="Nature21 v2.1.3 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
       </a>
       <br /><br />
       <ul>
@@ -31,7 +31,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="./assets/showcase-saverplanet.png?v=5" alt="SaverPlanet v2.2.5 — Eco Power & Zero-Admin PC Health" width="100%" />
+        <img src="./assets/showcase-saverplanet.png?v=6" alt="SaverPlanet v2.2.5 — Eco Power & Zero-Admin PC Health" width="100%" />
       </a>
       <br /><br />
       <ul>
@@ -44,14 +44,14 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=5" alt="Download Nature21 v2.1.3" /></a>&nbsp;
-      <a href="https://smileloveme.net/nature21/"><img src="./assets/btn-product.svg?v=5" alt="Nature21 Website" /></a>&nbsp;
-      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=5" alt="GitHub Releases" /></a>
+      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=6" alt="Download Nature21 v2.1.3" /></a>&nbsp;
+      <a href="https://smileloveme.net/nature21/"><img src="./assets/btn-product.svg?v=6" alt="Nature21 Website" /></a>&nbsp;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=6" alt="GitHub Releases" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=5" alt="Download SaverPlanet v2.2.5" /></a>&nbsp;
-      <a href="https://smileloveme.net/saverplanet/"><img src="./assets/btn-product.svg?v=5" alt="SaverPlanet Website" /></a>&nbsp;
-      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=5" alt="GitHub Releases" /></a>
+      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=6" alt="Download SaverPlanet v2.2.5" /></a>&nbsp;
+      <a href="https://smileloveme.net/saverplanet/"><img src="./assets/btn-product.svg?v=6" alt="SaverPlanet Website" /></a>&nbsp;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=6" alt="GitHub Releases" /></a>
     </td>
   </tr>
 </table>
@@ -77,7 +77,7 @@ scoop install nature21 saverplanet
 ### Engineering Philosophy
 
 <p align="center">
-  <img src="./assets/studio-pillars.png?v=5" alt="SmileLoveMe Studio Engineering Pillars — Zero Admin, Native .NET 8 0 ms Wake, Verifiable SHA-256 Releases" width="100%" />
+  <img src="./assets/studio-pillars.png?v=6" alt="SmileLoveMe Studio Engineering Pillars — Zero Admin, Native .NET 8 0 ms Wake, Verifiable SHA-256 Releases" width="100%" />
 </p>
 
 ---
