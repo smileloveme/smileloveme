@@ -19,10 +19,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Nature21 <code>v2.1.0</code></h3>
+      <h3>Nature21 <code>v2.1.1</code></h3>
       <p><em>4K Multi-Monitor Wallpapers, 2M+ Zen Podcasts, 30,000+ Global FM Radio &amp; Eye Care</em></p>
       <a href="https://smileloveme.net/nature21/">
-        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v210.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/nature21-wallpapers-v211.png" alt="Nature21 4K Wallpaper Studio" width="100%" />
       </a>
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; local folders per screen with Now Showing, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
@@ -32,27 +32,27 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>SaverPlanet <code>v2.2.2</code></h3>
+      <h3>SaverPlanet <code>v2.2.3</code></h3>
       <p><em>Eco Power Autopilot, Live CO2 Tracker &amp; Zero-Admin PC Health Forensics</em></p>
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v222.png" alt="SaverPlanet Dashboard" width="100%" />
+        <img src="https://smileloveme.net/wp-content/uploads/saverplanet-dashboard-v223.png" alt="SaverPlanet Dashboard" width="100%" />
       </a>
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival:</strong> Up to 2.5x unplugged battery via 5 zero-admin OS levers, Smart Game Guard for full FPS &amp; 24/7 Remote Desktop protection.</li>
         <li><strong>Live Power &amp; Battery Forecast:</strong> Multi-component wattage, yearly CO2/bill savings &amp; unplugged runtime across Max Survival, Eco, Balanced &amp; Max Performance.</li>
         <li><strong>Tri-Vendor 0-UAC PC Forensics:</strong> Live NVIDIA/AMD/Intel thermals, 23 ms Battery IOCTL, SMBIOS RAM slots, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>Storage Map &amp; Safe Clean-Up:</strong> Visual folder treemap, duplicate finder, non-admin startup manager, instant 0 ms reopen &amp; 50.70 MB verified setup.</li>
+        <li><strong>Storage Map &amp; Safe Clean-Up:</strong> Visual folder treemap, duplicate finder, non-admin startup manager, instant 0 ms reopen &amp; 50.71 MB verified setup.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.0)</strong></a> &middot;
+      <a href="https://smileloveme.net/get/nature21/"><strong>Download Free (v2.1.1)</strong></a> &middot;
       <a href="https://smileloveme.net/nature21/">Product Page</a> &middot;
       <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
     </td>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.2)</strong></a> &middot;
+      <a href="https://smileloveme.net/get/saverplanet/"><strong>Download Free (v2.2.3)</strong></a> &middot;
       <a href="https://smileloveme.net/saverplanet/">Product Page</a> &middot;
       <a href="https://github.com/smileloveme/smileloveme-studio/releases">GitHub Releases</a>
     </td>
