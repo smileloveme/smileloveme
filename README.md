@@ -19,37 +19,37 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/nature21/">
-        <img src="./assets/showcase-nature21.png?v=4" alt="Nature21 v2.1.2 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
+        <img src="./assets/showcase-nature21.png?v=4" alt="Nature21 v2.1.3 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
       </a>
       <br /><br />
       <ul>
         <li><strong>4K Multi-Monitor Wallpapers:</strong> Daily UHD, Deep Space, curated 4K feeds &amp; local folders per screen with Now Showing, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
         <li><strong>2M+ Zen Podcasts &amp; 30,000+ FM:</strong> Stream free RSS podcasts with 15-country charts, Silence Trim, Up Next &amp; OPML sync, plus instant live FM with 3-Band EQ &amp; rain mixes.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Gentle floating Live Bar eye breaks, calm breathing cues, focus timer sprints &amp; 1-click Clean Desktop toggle.</li>
-        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU, zero blank flash), crisp Solid Flat switches, 520 ms click-tab scroll-to-top &amp; 50.27 MB setup.</li>
+        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU, zero blank flash), crisp Solid Flat switches, 520 ms click-tab scroll-to-top &amp; 50.28 MB setup.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="./assets/showcase-saverplanet.png?v=4" alt="SaverPlanet v2.2.4 — Eco Power & Zero-Admin PC Health" width="100%" />
+        <img src="./assets/showcase-saverplanet.png?v=4" alt="SaverPlanet v2.2.5 — Eco Power & Zero-Admin PC Health" width="100%" />
       </a>
       <br /><br />
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival:</strong> Up to 2.5x unplugged battery via 5 zero-admin OS levers, Smart Game Guard for full FPS &amp; 24/7 Remote Desktop protection.</li>
         <li><strong>Live Power &amp; Battery Forecast:</strong> Multi-component wattage, yearly CO2/bill savings &amp; unplugged runtime across Max Survival, Eco, Balanced &amp; Max Performance.</li>
         <li><strong>Tri-Vendor 0-UAC PC Forensics:</strong> Live NVIDIA/AMD/Intel thermals, 23 ms Battery IOCTL, SMBIOS RAM slots, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU), crisp Solid Flat switches, 520 ms click-tab scroll-to-top, disk treemap &amp; 50.70 MB setup.</li>
+        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU), crisp Solid Flat switches, 520 ms click-tab scroll-to-top, disk treemap &amp; 50.72 MB setup.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=4" alt="Download Nature21 v2.1.2" /></a>&nbsp;
+      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=4" alt="Download Nature21 v2.1.3" /></a>&nbsp;
       <a href="https://smileloveme.net/nature21/"><img src="./assets/btn-product.svg?v=4" alt="Nature21 Website" /></a>&nbsp;
       <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=4" alt="GitHub Releases" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=4" alt="Download SaverPlanet v2.2.4" /></a>&nbsp;
+      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=4" alt="Download SaverPlanet v2.2.5" /></a>&nbsp;
       <a href="https://smileloveme.net/saverplanet/"><img src="./assets/btn-product.svg?v=4" alt="SaverPlanet Website" /></a>&nbsp;
       <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=4" alt="GitHub Releases" /></a>
     </td>
