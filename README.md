@@ -1,13 +1,13 @@
 <div align="center">
   <a href="https://smileloveme.net/">
-    <img src="./assets/studio-hero-banner.png?v=3" alt="SmileLoveMe Studio — Calm 4K Aesthetics & Eco PC Care for Windows 10 & 11" width="100%" />
+    <img src="./assets/studio-hero-banner.png?v=4" alt="SmileLoveMe Studio — Calm 4K Aesthetics & Eco PC Care for Windows 10 & 11" width="100%" />
   </a>
 
   <p>
-    <a href="https://smileloveme.net/"><img src="./assets/badge-website.svg?v=3" alt="Website smileloveme.net" /></a>&nbsp;
-    <a href="https://github.com/smileloveme/scoop-smileloveme"><img src="./assets/badge-winget.svg?v=3" alt="WinGet and Scoop CLI" /></a>&nbsp;
-    <a href="https://smileloveme.net/download-app/"><img src="./assets/badge-windows.svg?v=3" alt="Windows 10 and 11 x64 Zero Admin" /></a>&nbsp;
-    <a href="https://smileloveme.net/app-releases/"><img src="./assets/badge-sha256.svg?v=3" alt="100% Free SHA-256 Verified" /></a>
+    <a href="https://smileloveme.net/"><img src="./assets/badge-website.svg?v=4" alt="Website smileloveme.net" /></a>&nbsp;
+    <a href="https://github.com/smileloveme/scoop-smileloveme"><img src="./assets/badge-winget.svg?v=4" alt="WinGet and Scoop CLI" /></a>&nbsp;
+    <a href="https://smileloveme.net/download-app/"><img src="./assets/badge-windows.svg?v=4" alt="Windows 10 and 11 x64 Zero Admin" /></a>&nbsp;
+    <a href="https://smileloveme.net/app-releases/"><img src="./assets/badge-sha256.svg?v=4" alt="100% Free SHA-256 Verified" /></a>
   </p>
 </div>
 
@@ -19,39 +19,39 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/nature21/">
-        <img src="./assets/showcase-nature21.png?v=3" alt="Nature21 v2.1.2 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
+        <img src="./assets/showcase-nature21.png?v=4" alt="Nature21 v2.1.2 — 4K Wallpaper & Zen Podcasts Studio" width="100%" />
       </a>
       <br /><br />
       <ul>
-        <li><strong>4K Multi-Monitor Wallpapers:</strong> Bing UHD, curated 4K feeds &amp; local folders per screen with Now Showing, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
+        <li><strong>4K Multi-Monitor Wallpapers:</strong> Daily UHD, Deep Space, curated 4K feeds &amp; local folders per screen with Now Showing, 1-click Shuffle, <code>Ctrl+Alt+F</code> favorites &amp; adaptive accent.</li>
         <li><strong>2M+ Zen Podcasts &amp; 30,000+ FM:</strong> Stream free RSS podcasts with 15-country charts, Silence Trim, Up Next &amp; OPML sync, plus instant live FM with 3-Band EQ &amp; rain mixes.</li>
         <li><strong>20-20-20 Eye-Care &amp; Pomodoro:</strong> Gentle floating Live Bar eye breaks, calm breathing cues, focus timer sprints &amp; 1-click Clean Desktop toggle.</li>
-        <li><strong>True 0 ms Reopen &amp; Apple Flat:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU, zero blank flash), crisp Apple Flat switches, 520 ms click-tab scroll-to-top &amp; 50.27 MB setup.</li>
+        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU, zero blank flash), crisp Solid Flat switches, 520 ms click-tab scroll-to-top &amp; 50.27 MB setup.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <a href="https://smileloveme.net/saverplanet/">
-        <img src="./assets/showcase-saverplanet.png?v=3" alt="SaverPlanet v2.2.4 — Eco Power & Zero-Admin PC Health" width="100%" />
+        <img src="./assets/showcase-saverplanet.png?v=4" alt="SaverPlanet v2.2.4 — Eco Power & Zero-Admin PC Health" width="100%" />
       </a>
       <br /><br />
       <ul>
         <li><strong>Eco Autopilot &amp; Max Survival:</strong> Up to 2.5x unplugged battery via 5 zero-admin OS levers, Smart Game Guard for full FPS &amp; 24/7 Remote Desktop protection.</li>
         <li><strong>Live Power &amp; Battery Forecast:</strong> Multi-component wattage, yearly CO2/bill savings &amp; unplugged runtime across Max Survival, Eco, Balanced &amp; Max Performance.</li>
         <li><strong>Tri-Vendor 0-UAC PC Forensics:</strong> Live NVIDIA/AMD/Intel thermals, 23 ms Battery IOCTL, SMBIOS RAM slots, NVMe S.M.A.R.T. &amp; offline HTML reports.</li>
-        <li><strong>True 0 ms Reopen &amp; Clean-Up:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU), crisp Apple Flat switches, 520 ms click-tab scroll-to-top, disk treemap &amp; 50.70 MB setup.</li>
+        <li><strong>True 0 ms Reopen &amp; Solid Flat UI:</strong> Hot tray wake (&lt;16 ms, ~0% idle CPU), crisp Solid Flat switches, 520 ms click-tab scroll-to-top, disk treemap &amp; 50.70 MB setup.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=3" alt="Download Nature21 v2.1.2" /></a>&nbsp;
-      <a href="https://smileloveme.net/nature21/"><img src="./assets/btn-product.svg?v=3" alt="Nature21 Website" /></a>&nbsp;
-      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=3" alt="GitHub Releases" /></a>
+      <a href="https://smileloveme.net/get/nature21/"><img src="./assets/btn-dl-nature21.svg?v=4" alt="Download Nature21 v2.1.2" /></a>&nbsp;
+      <a href="https://smileloveme.net/nature21/"><img src="./assets/btn-product.svg?v=4" alt="Nature21 Website" /></a>&nbsp;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=4" alt="GitHub Releases" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=3" alt="Download SaverPlanet v2.2.4" /></a>&nbsp;
-      <a href="https://smileloveme.net/saverplanet/"><img src="./assets/btn-product.svg?v=3" alt="SaverPlanet Website" /></a>&nbsp;
-      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=3" alt="GitHub Releases" /></a>
+      <a href="https://smileloveme.net/get/saverplanet/"><img src="./assets/btn-dl-saverplanet.svg?v=4" alt="Download SaverPlanet v2.2.4" /></a>&nbsp;
+      <a href="https://smileloveme.net/saverplanet/"><img src="./assets/btn-product.svg?v=4" alt="SaverPlanet Website" /></a>&nbsp;
+      <a href="https://github.com/smileloveme/smileloveme-studio/releases"><img src="./assets/btn-releases.svg?v=4" alt="GitHub Releases" /></a>
     </td>
   </tr>
 </table>
@@ -68,7 +68,7 @@ winget install SmileLoveMe.SaverPlanet
 scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
 
-# Nature21 on Microsoft WinGet (Azure Sandbox Passed — PR #505178)
+# Nature21 on Microsoft WinGet (PR #522733)
 # winget install SmileLoveMe.Nature21
 ```
 
@@ -77,7 +77,7 @@ scoop install nature21 saverplanet
 ### Engineering Philosophy
 
 <p align="center">
-  <img src="./assets/studio-pillars.png" alt="SmileLoveMe Studio Engineering Pillars — Zero Admin, Native .NET 8 0 ms Wake, Verifiable SHA-256 Releases" width="100%" />
+  <img src="./assets/studio-pillars.png?v=4" alt="SmileLoveMe Studio Engineering Pillars — Zero Admin, Native .NET 8 0 ms Wake, Verifiable SHA-256 Releases" width="100%" />
 </p>
 
 ---
