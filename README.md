@@ -61,15 +61,13 @@
 ### Quick Install (Windows 10 & 11 x64)
 
 ```powershell
-# Install SaverPlanet via Microsoft WinGet (Official Live)
+# Install via Microsoft WinGet (Official)
+winget install SmileLoveMe.Nature21
 winget install SmileLoveMe.SaverPlanet
 
-# Install both apps via Official Scoop Bucket (Instant)
+# Or install via Official Scoop Bucket
 scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21 saverplanet
-
-# Nature21 on Microsoft WinGet (PR #522733)
-# winget install SmileLoveMe.Nature21
 ```
 
 ---
